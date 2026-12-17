@@ -1,11 +1,11 @@
-<!-- Header Banner -->
+<!-- Header Banner (Fixed) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:38BDF8,100:D946EF&height=200&section=header&text=SURAJ%20DAS%20//%20KIRA&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Data%20Science%20%26%20Deep%20Learning&descSize=16&descAlignY=62&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:38BDF8&height=180&section=header&text=SURAJ%20DAS&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=KIRA%20-%20AI%20%2F%20ML%20Engineer&descAlignY=62" width="100%" />
 </div>
 
-<!-- Animated Tagline -->
+<!-- Animated Tagline (Mobile-Friendly Width) -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=HELLO%2C+FUTURE+%2F%2F+BUILDING+END-TO-END+AI+SYSTEMS;B.Tech+Data+Science+%26+AI+%7C+West+Bengal%2C+India;Deep+Learning+%E2%80%A2+Agentic+AI+%E2%80%A2+Full-Stack+ML" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=HELLO%2C+FUTURE+%2F%2F+BUILDING+AI;B.Tech+Data+Science+%26+AI;Deep+Learning+%E2%80%A2+Agentic+AI;Full-Stack+ML+%26+LLM+Apps" alt="Typing SVG" />
 </div>
 
 <!-- Profile Status Badges -->
@@ -41,7 +41,6 @@
   <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=38BDF8" />
   <img src="https://img.shields.io/badge/Gemini_API-0D1117?style=for-the-badge&logo=googlegemini&logoColor=38BDF8" />
   <img src="https://img.shields.io/badge/LangChain-0D1117?style=for-the-badge&logo=langchain&logoColor=22C55E" />
-  <img src="https://img.shields.io/badge/Groq-0D1117?style=for-the-badge&logoColor=D946EF" />
 </div>
 
 ---
@@ -96,34 +95,40 @@
 <div align="center">
   <h3>📊 GitHub Dashboard</h3>
 
-  <!-- Full Profile Summary -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kiraslife&theme=tokyonight" width="100%" />
 
   <br/>
 
-  <!-- Side-by-side Stats & Languages -->
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kiraslife&theme=tokyonight" width="49%" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kiraslife&theme=tokyonight" width="49%" />
 
   <br/><br/>
 
-  <!-- Streak Card -->
-  <img src="https://streak-stats.demolab.com?user=kiraslife&theme=tokyonight&hide_border=false&background=0D1117&border=38BDF8&ring=D946EF&fire=38BDF8&currStreakLabel=38BDF8" width="85%" />
+  <img src="https://streak-stats.demolab.com?user=kiraslife&theme=tokyonight&hide_border=false&background=0D1117&border=38BDF8&ring=D946EF&fire=38BDF8&currStreakLabel=38BDF8" width="100%" />
 
   <br/><br/>
 
-  <!-- Activity Graph -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=kiraslife&bg_color=0D1117&color=38BDF8&line=D946EF&point=22C55E&area=true&area_color=38BDF8&hide_border=false&custom_title=Contribution%20Telemetry" width="100%" />
+</div>
+
+---
+
+<!-- Games Section: Snake + Pac-Man -->
+<div align="center">
+  <h3>🎮 Contribution Arcade</h3>
+
+  <!-- Snake Game (Already Active) -->
+  <img src="https://raw.githubusercontent.com/kiraslife/kiraslife/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
 
   <br/><br/>
 
-  <!-- Contribution Snake -->
-  <img src="https://raw.githubusercontent.com/kiraslife/kiraslife/output/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <!-- Pac-Man Game (Requires the workflow below) -->
+  <img src="https://raw.githubusercontent.com/kiraslife/kiraslife/output/pacman-contribution-graph-dark.svg" alt="Contribution Pac-Man" width="100%" />
 </div>
 
 <br/>
 
 <!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D946EF,50:38BDF8,100:0D1117&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D946EF,100:0D1117&height=100&section=footer" width="100%" />
 </div>
